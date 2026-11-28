@@ -2,7 +2,7 @@
 import re
 from .rag import Retriever
 from .prompts import build_messages, NOT_FOUND
-from . import llm
+from . import llm, safety
 
 _ret = None
 
@@ -29,18 +29,26 @@ def retriever():
 
 
 def answer(question, lang="en", provider="groq", history=None, ret=None, llm_fn=None, rewrite=True, hints_only=False):
+    if safety.check(question):   # distress first, maths later: no retrieval, no model call
+        return {"answer": safety.message(lang), "grounded": False, "citations": [], "latency_s": 0.0, "provider": None, "refused_by": "safety", "search_keywords": ""}
     ret = ret or retriever()
     llm_fn = llm_fn or llm.chat
     prev = next((m["content"] for m in reversed(history or []) if m["role"] == "user"), "")
     text = f"{prev} {question}" if prev and len(question.split()) < 8 else question   # short follow-up ("I don't understand"): keep the topic
-    keywords, rw_latency = rewrite_query(text, provider, llm_fn) if rewrite else ("", 0.0)
+    rw_usage = {}
+
+    def rw_fn(p, m):   # remember the tokens of the query-rewrite call: it is part of the real cost of one question
+        r = llm_fn(p, m)
+        rw_usage.update(r.get("usage") or {})
+        return r
+    keywords, rw_latency = rewrite_query(text, provider, rw_fn) if rewrite else ("", 0.0)
     hits, enough = ret.grounded_many([text, keywords] if keywords else [text])
     if not enough:
-        return {"answer": NOT_FOUND.get(lang, NOT_FOUND["en"]), "grounded": False, "citations": [], "latency_s": 0.0, "provider": None, "refused_by": "retrieval", "search_keywords": keywords}
+        return {"answer": NOT_FOUND.get(lang, NOT_FOUND["en"]), "grounded": False, "citations": [], "latency_s": 0.0, "provider": None, "refused_by": "retrieval", "search_keywords": keywords, "rewrite_usage": rw_usage}
     res = llm_fn(provider, build_messages(question, hits, lang, history, hints_only))
     if res["text"].strip().strip(".").upper().startswith("NOT_FOUND"):  # the model judged the excerpts insufficient
         return {"answer": NOT_FOUND.get(lang, NOT_FOUND["en"]), "grounded": False, "citations": [], "latency_s": round(res["latency_s"] + rw_latency, 2),
-                "provider": res["provider"], "model": res["model"], "usage": res["usage"], "refused_by": "model", "search_keywords": keywords,
+                "provider": res["provider"], "model": res["model"], "usage": res["usage"], "refused_by": "model", "search_keywords": keywords, "rewrite_usage": rw_usage,
                 "citations_considered": [h["label"] for h in hits]}
     # models sometimes cite by excerpt number ("[3]") instead of the label: map it back to the label of that excerpt
     res["text"] = re.sub(r"\[(\d{1,2})\](?!\()", lambda m: f"[{hits[int(m.group(1)) - 1]['label']}]" if 1 <= int(m.group(1)) <= len(hits) else m.group(0), res["text"])
@@ -50,5 +58,5 @@ def answer(question, lang="en", provider="groq", history=None, ret=None, llm_fn=
     return {
         "answer": res["text"], "grounded": True, "latency_s": round(res["latency_s"] + rw_latency, 2), "search_keywords": keywords, "provider": res["provider"], "model": res["model"],
         "usage": res["usage"], "citations": [{"label": h["label"], "page": h["page"], "printed_page": h.get("printed_page"), "topic": h["topic"], "source": h["source"], "score": h["score"]} for h in hits],
-        "unverified_citations": bad,
+        "unverified_citations": bad, "rewrite_usage": rw_usage,
     }

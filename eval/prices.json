@@ -1,0 +1,10 @@
+{
+  "_comment": "Fill from the OFFICIAL pricing pages on the day you run the estimate (prices change). USD per 1,000,000 tokens. Leave null if unknown: the script then skips the money line for that model.",
+  "checked_on": "",
+  "models": {
+    "groq:openai/gpt-oss-120b":            {"input_per_m": null, "output_per_m": null, "source": "https://groq.com/pricing"},
+    "gemini:gemini-3-flash-preview":       {"input_per_m": null, "output_per_m": null, "source": "https://ai.google.dev/gemini-api/docs/pricing"},
+    "ollama:llama3.2:3b":                  {"input_per_m": 0,    "output_per_m": 0,    "source": "local model: no per-token price, but you pay for the machine (see hardware_usd_per_month)"}
+  },
+  "hardware_usd_per_month": null
+}

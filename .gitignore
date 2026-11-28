@@ -3,8 +3,8 @@
 __pycache__/
 *.pyc
 .pytest_cache/
+.idea/
 data/raw/
 data/processed/
 data/*.db
 data/.jwt_secret
-.idea/

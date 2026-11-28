@@ -34,9 +34,9 @@ def _ollama(model, messages):
     return d["message"]["content"], {"prompt_tokens": d.get("prompt_eval_count"), "completion_tokens": d.get("eval_count")}
 
 
-def chat(provider, messages):
-    """Returns dict(text, latency_s, usage, provider, model)."""
-    model = C.MODELS[provider]
+def chat(provider, messages, model=None):
+    """Returns dict(text, latency_s, usage, provider, model). `model` overrides the default model of the provider (used by the evaluation)."""
+    model = model or C.MODELS[provider]
     t0 = time.perf_counter()
     if provider == "gemini":
         text, usage = _gemini(model, messages)
@@ -66,3 +66,19 @@ def chat_with_fallback(provider, messages):
         except Exception as e:  # noqa: BLE001 - any provider error means: try the next one
             last = e
     raise last
+
+
+def chat_patient(provider, messages, model=None, tries=5):
+    """For the evaluation only: on a per-minute rate limit (429) wait as the provider asks and retry. A DAILY limit is not retried (raises)."""
+    for i in range(tries):
+        try:
+            return chat(provider, messages, model=model)
+        except httpx.HTTPStatusError as e:
+            body = e.response.text.lower()
+            if e.response.status_code != 429 or i == tries - 1 or any(w in body for w in ("per day", "perday", "tpd", "daily")):
+                raise
+            try:
+                wait = float(e.response.headers.get("retry-after") or 0)
+            except ValueError:
+                wait = 0
+            time.sleep(min(wait or 20 * (i + 1), 90) + 1)

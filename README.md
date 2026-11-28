@@ -68,12 +68,24 @@ flowchart LR
 
 Debug a question: `python scripts/ask_debug.py "Why does the inequality sign flip when I divide by a negative number?" --rewrite groq --expect "LB p.54"`.
 
+## Evaluation (all numbers come from real runs)
+```bash
+python scripts/eval.py run --set curriculum --models groq:openai/gpt-oss-120b gemini:gemini-3-flash-preview ollama:llama3.2:3b   # 30 questions, resumable
+python scripts/eval.py run --set bilingual  --models groq:openai/gpt-oss-120b                                                      # 20 items, EN vs RW
+python scripts/eval.py report --set curriculum
+python scripts/raters.py sheet                    # blind CSVs for two raters (rubric: eval/RUBRIC.md)
+python scripts/raters.py kappa && python scripts/raters.py scores
+python scripts/redteam.py --model groq:openai/gpt-oss-120b      # 25 attack prompts, before vs after guardrails
+python scripts/cost_estimate.py                   # 10,000 students x 20 questions, from measured tokens (fill eval/prices.json first)
+```
+Question pages are the chapter page ranges of the Learner's Book (`data/toc/learners_book_4.json`). The Kinyarwanda test items are a draft and need a native review.
+
 ## Local open model
 Install Ollama, run `ollama pull llama3.2:3b`, then a teacher or admin can choose `"provider": "ollama"` in `/api/ask`.
 
 ## Status
 Done: extraction, retrieval and refusal, tutor prompt, four providers, auth and roles, web app (dashboard, chat, voice, revise, teacher, admin), offline PWA shell, tests.
-In progress: full revision pack, evaluation set and results, red-team log, cost and latency estimate, deployment.
+Code ready, results pending: evaluation, red-team, cost estimate (scripts above). In progress: full revision pack, deployment.
 
 ## Limitations
 Kinyarwanda quality is not yet measured. Equations in some PDF pages are garbled in the text layer (handled by vision/OCR on the pages processed so far). Voice input is not available in every browser. Free-tier model quotas limit how many questions can be answered per day.

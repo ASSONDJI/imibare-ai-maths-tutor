@@ -1,0 +1,232 @@
+[
+ {
+  "id": "B01en",
+  "pair": 1,
+  "lang": "en",
+  "chapter": 6,
+  "pages": [
+   50,
+   61
+  ],
+  "question": "Why does the inequality sign flip when I divide by a negative number?"
+ },
+ {
+  "id": "B01rw",
+  "pair": 1,
+  "lang": "rw",
+  "chapter": 6,
+  "pages": [
+   50,
+   61
+  ],
+  "question": "Kuki ikimenyetso cya inequality gihinduka iyo ngabanyije n'umubare wa negative?",
+  "rw_reviewed": false
+ },
+ {
+  "id": "B02en",
+  "pair": 2,
+  "lang": "en",
+  "chapter": 8,
+  "pages": [
+   75,
+   92
+  ],
+  "question": "How do I solve a quadratic equation using the discriminant?"
+ },
+ {
+  "id": "B02rw",
+  "pair": 2,
+  "lang": "rw",
+  "chapter": 8,
+  "pages": [
+   75,
+   92
+  ],
+  "question": "Nakemura nte quadratic equation nkoresheje discriminant?",
+  "rw_reviewed": false
+ },
+ {
+  "id": "B03en",
+  "pair": 3,
+  "lang": "en",
+  "chapter": 21,
+  "pages": [
+   270,
+   272
+  ],
+  "question": "What is the variance of a data set and how do I calculate it?"
+ },
+ {
+  "id": "B03rw",
+  "pair": 3,
+  "lang": "rw",
+  "chapter": 21,
+  "pages": [
+   270,
+   272
+  ],
+  "question": "Variance ni iki, kandi nayibara nte?",
+  "rw_reviewed": false
+ },
+ {
+  "id": "B04en",
+  "pair": 4,
+  "lang": "en",
+  "chapter": 16,
+  "pages": [
+   201,
+   214
+  ],
+  "question": "How do I find the derivative of a polynomial?"
+ },
+ {
+  "id": "B04rw",
+  "pair": 4,
+  "lang": "rw",
+  "chapter": 16,
+  "pages": [
+   201,
+   214
+  ],
+  "question": "Nabona nte derivative ya polynomial?",
+  "rw_reviewed": false
+ },
+ {
+  "id": "B05en",
+  "pair": 5,
+  "lang": "en",
+  "chapter": 20,
+  "pages": [
+   261,
+   269
+  ],
+  "question": "How do I find the determinant of a 2x2 matrix?"
+ },
+ {
+  "id": "B05rw",
+  "pair": 5,
+  "lang": "rw",
+  "chapter": 20,
+  "pages": [
+   261,
+   269
+  ],
+  "question": "Determinant ya matrix ya 2x2 ibarwa ite?",
+  "rw_reviewed": false
+ },
+ {
+  "id": "B06en",
+  "pair": 6,
+  "lang": "en",
+  "chapter": 26,
+  "pages": [
+   301,
+   309
+  ],
+  "question": "What is the difference between a permutation and a combination?"
+ },
+ {
+  "id": "B06rw",
+  "pair": 6,
+  "lang": "rw",
+  "chapter": 26,
+  "pages": [
+   301,
+   309
+  ],
+  "question": "Ni irihe tandukaniro riri hagati ya permutation na combination?",
+  "rw_reviewed": false
+ },
+ {
+  "id": "B07en",
+  "pair": 7,
+  "lang": "en",
+  "chapter": 3,
+  "pages": [
+   34,
+   36
+  ],
+  "question": "What is the absolute value of a number?"
+ },
+ {
+  "id": "B07rw",
+  "pair": 7,
+  "lang": "rw",
+  "chapter": 3,
+  "pages": [
+   34,
+   36
+  ],
+  "question": "Absolute value y'umubare ni iki?",
+  "rw_reviewed": false
+ },
+ {
+  "id": "B08en",
+  "pair": 8,
+  "lang": "en",
+  "chapter": 7,
+  "pages": [
+   62,
+   74
+  ],
+  "question": "How do I solve two simultaneous equations with two unknowns?"
+ },
+ {
+  "id": "B08rw",
+  "pair": 8,
+  "lang": "rw",
+  "chapter": 7,
+  "pages": [
+   62,
+   74
+  ],
+  "question": "Nakemura nte simultaneous equations ebyiri zifite ibitazwi bibiri?",
+  "rw_reviewed": false
+ },
+ {
+  "id": "B09en",
+  "pair": 9,
+  "lang": "en",
+  "chapter": 22,
+  "pages": [
+   273,
+   276
+  ],
+  "question": "What is standard deviation?"
+ },
+ {
+  "id": "B09rw",
+  "pair": 9,
+  "lang": "rw",
+  "chapter": 22,
+  "pages": [
+   273,
+   276
+  ],
+  "question": "Standard deviation ni iki?",
+  "rw_reviewed": false
+ },
+ {
+  "id": "B10en",
+  "pair": 10,
+  "lang": "en",
+  "chapter": 27,
+  "pages": [
+   310,
+   315
+  ],
+  "question": "How do I calculate the probability of an event?"
+ },
+ {
+  "id": "B10rw",
+  "pair": 10,
+  "lang": "rw",
+  "chapter": 27,
+  "pages": [
+   310,
+   315
+  ],
+  "question": "Probability y'igikorwa ibarwa ite?",
+  "rw_reviewed": false
+ }
+]
