@@ -1,0 +1,10 @@
+fastapi
+httpx
+pdfplumber
+pydantic
+pyjwt
+pymupdf
+pytest
+rank_bm25
+snowballstemmer
+uvicorn

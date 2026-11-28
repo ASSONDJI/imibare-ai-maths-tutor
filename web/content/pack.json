@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "demo": true,
+  "reviewed": false,
+  "note": "Demo pack. Build the real pack with scripts/build_pack.py from the REB chapters, then have a teacher review it.",
+  "chapters": [
+    {
+      "id": "demo-ineq",
+      "title": {"en": "Inequalities in one unknown (demo)", "rw": "Inequalities mu kitazwi kimwe (icyitegererezo)"},
+      "source": "LB p.54",
+      "points": [
+        {"en": "The direction of an inequality does **not change** when both sides are multiplied or divided by the same **positive** number.",
+         "rw": "Icyerekezo cya inequality **ntigihinduka** iyo impande zombi zikubwe cyangwa zigabanyijwe n'umubare umwe wa **positive**."},
+        {"en": "It is **reversed** when both sides are multiplied or divided by the same **negative** number. Example: from $-2x > 4$ we get $x < -2$.",
+         "rw": "**Kirahinduka** iyo impande zombi zikubwe cyangwa zigabanyijwe n'umubare umwe wa **negative**. Urugero: kuri $-2x > 4$ tubona $x < -2$."},
+        {"en": "Check your answer by testing one value of your solution in the original inequality.",
+         "rw": "Genzura igisubizo cyawe ugerageza agaciro kamwe k'igisubizo mu nequality y'ibanze."}
+      ],
+      "questions": [
+        {"q": {"en": "Solve $3x - 5 > 10$.", "rw": "Kemura $3x - 5 > 10$."},
+         "hint": {"en": "Add 5 to both sides, then divide by 3 (a positive number).", "rw": "Ongeraho 5 ku mpande zombi, hanyuma ugabanye na 3 (umubare wa positive)."},
+         "answer": {"en": "$3x > 15$, so $x > 5$.", "rw": "$3x > 15$, bityo $x > 5$."}},
+        {"q": {"en": "Solve $-2x + 6 > 10$.", "rw": "Kemura $-2x + 6 > 10$."},
+         "hint": {"en": "Subtract 6 from both sides. Then divide by $-2$: what happens to the sign?", "rw": "Kuramo 6 ku mpande zombi. Hanyuma ugabanye na $-2$: ikimenyetso kigenda gite?"},
+         "answer": {"en": "$-2x > 4$. Dividing by $-2$ reverses the sign, so $x < -2$.", "rw": "$-2x > 4$. Kugabanya na $-2$ bihindura ikimenyetso, bityo $x < -2$."}}
+      ]
+    }
+  ]
+}
