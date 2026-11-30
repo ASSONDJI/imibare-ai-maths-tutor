@@ -7,7 +7,12 @@
    2,
    18
   ],
-  "question": "What are sine, cosine and tangent in a right-angled triangle?"
+  "question": "What are sine, cosine and tangent in a right-angled triangle?",
+  "unit": 1,
+  "unit_pages": [
+   1,
+   32
+  ]
  },
  {
   "id": "C02",
@@ -17,7 +22,12 @@
    2,
    18
   ],
-  "question": "How do I convert an angle from degrees to radians?"
+  "question": "How do I convert an angle from degrees to radians?",
+  "unit": 1,
+  "unit_pages": [
+   1,
+   32
+  ]
  },
  {
   "id": "C03",
@@ -27,7 +37,12 @@
    2,
    18
   ],
-  "question": "What is the value of tan 45 degrees and why?"
+  "question": "What is the value of tan 45 degrees and why?",
+  "unit": 1,
+  "unit_pages": [
+   1,
+   32
+  ]
  },
  {
   "id": "C04",
@@ -37,7 +52,12 @@
    19,
    33
   ],
-  "question": "How do I use the sine rule to find a missing side of a triangle?"
+  "question": "How do I use the sine rule to find a missing side of a triangle?",
+  "unit": 1,
+  "unit_pages": [
+   1,
+   32
+  ]
  },
  {
   "id": "C05",
@@ -47,7 +67,12 @@
    34,
    36
   ],
-  "question": "What is the absolute value of a number, and how do I solve |x - 3| = 5?"
+  "question": "What is the absolute value of a number, and how do I solve |x - 3| = 5?",
+  "unit": 2,
+  "unit_pages": [
+   33,
+   48
+  ]
  },
  {
   "id": "C06",
@@ -57,7 +82,12 @@
    37,
    43
   ],
-  "question": "How do I simplify a square root like the root of 50?"
+  "question": "How do I simplify a square root like the root of 50?",
+  "unit": 2,
+  "unit_pages": [
+   33,
+   48
+  ]
  },
  {
   "id": "C07",
@@ -67,7 +97,12 @@
    44,
    49
   ],
-  "question": "What is a decimal logarithm, and what is log of 1000?"
+  "question": "What is a decimal logarithm, and what is log of 1000?",
+  "unit": 2,
+  "unit_pages": [
+   33,
+   48
+  ]
  },
  {
   "id": "C08",
@@ -77,7 +112,12 @@
    50,
    61
   ],
-  "question": "Why does the inequality sign flip when I divide by a negative number?"
+  "question": "Why does the inequality sign flip when I divide by a negative number?",
+  "unit": 3,
+  "unit_pages": [
+   49,
+   103
+  ]
  },
  {
   "id": "C09",
@@ -87,7 +127,12 @@
    50,
    61
   ],
-  "question": "How do I solve the equation 3x + 5 = 20?"
+  "question": "How do I solve the equation 3x + 5 = 20?",
+  "unit": 3,
+  "unit_pages": [
+   49,
+   103
+  ]
  },
  {
   "id": "C10",
@@ -97,7 +142,12 @@
    62,
    74
   ],
-  "question": "How do I solve two simultaneous equations by substitution?"
+  "question": "How do I solve two simultaneous equations by substitution?",
+  "unit": 3,
+  "unit_pages": [
+   49,
+   103
+  ]
  },
  {
   "id": "C11",
@@ -107,7 +157,12 @@
    75,
    92
   ],
-  "question": "How do I solve a quadratic equation using the discriminant?"
+  "question": "How do I solve a quadratic equation using the discriminant?",
+  "unit": 3,
+  "unit_pages": [
+   49,
+   103
+  ]
  },
  {
   "id": "C12",
@@ -117,7 +172,12 @@
    75,
    92
   ],
-  "question": "How do I solve a quadratic inequality like x^2 - 5x + 6 < 0?"
+  "question": "How do I solve a quadratic inequality like x^2 - 5x + 6 < 0?",
+  "unit": 3,
+  "unit_pages": [
+   49,
+   103
+  ]
  },
  {
   "id": "C13",
@@ -127,7 +187,12 @@
    75,
    92
   ],
-  "question": "What is the sum and the product of the roots of a quadratic equation?"
+  "question": "What is the sum and the product of the roots of a quadratic equation?",
+  "unit": 3,
+  "unit_pages": [
+   49,
+   103
+  ]
  },
  {
   "id": "C14",
@@ -137,7 +202,12 @@
    93,
    104
   ],
-  "question": "How can I use a quadratic equation to solve a word problem about the area of a rectangle?"
+  "question": "How can I use a quadratic equation to solve a word problem about the area of a rectangle?",
+  "unit": 3,
+  "unit_pages": [
+   49,
+   103
+  ]
  },
  {
   "id": "C15",
@@ -147,7 +217,12 @@
    105,
    127
   ],
-  "question": "What is the domain of a function?"
+  "question": "What is the domain of a function?",
+  "unit": 4,
+  "unit_pages": [
+   104,
+   133
+  ]
  },
  {
   "id": "C16",
@@ -157,7 +232,12 @@
    105,
    127
   ],
-  "question": "How do I know if a function is even or odd?"
+  "question": "How do I know if a function is even or odd?",
+  "unit": 4,
+  "unit_pages": [
+   104,
+   133
+  ]
  },
  {
   "id": "C17",
@@ -167,7 +247,12 @@
    135,
    155
   ],
-  "question": "What does the limit of a function at a point mean?"
+  "question": "What does the limit of a function at a point mean?",
+  "unit": 5,
+  "unit_pages": [
+   134,
+   193
+  ]
  },
  {
   "id": "C18",
@@ -177,7 +262,12 @@
    156,
    161
   ],
-  "question": "How do I find a limit when I get 0/0?"
+  "question": "How do I find a limit when I get 0/0?",
+  "unit": 5,
+  "unit_pages": [
+   134,
+   193
+  ]
  },
  {
   "id": "C19",
@@ -187,7 +277,12 @@
    195,
    200
   ],
-  "question": "What is the derivative of a function at a point?"
+  "question": "What is the derivative of a function at a point?",
+  "unit": 6,
+  "unit_pages": [
+   194,
+   243
+  ]
  },
  {
   "id": "C20",
@@ -197,7 +292,12 @@
    201,
    214
   ],
-  "question": "How do I differentiate a polynomial such as f(x) = 3x^4 - 2x + 5?"
+  "question": "How do I differentiate a polynomial such as f(x) = 3x^4 - 2x + 5?",
+  "unit": 6,
+  "unit_pages": [
+   194,
+   243
+  ]
  },
  {
   "id": "C21",
@@ -207,7 +307,12 @@
    201,
    214
   ],
-  "question": "What is the quotient rule for derivatives?"
+  "question": "What is the quotient rule for derivatives?",
+  "unit": 6,
+  "unit_pages": [
+   194,
+   243
+  ]
  },
  {
   "id": "C22",
@@ -217,7 +322,12 @@
    215,
    243
   ],
-  "question": "How do I use the derivative to find where a function is increasing?"
+  "question": "How do I use the derivative to find where a function is increasing?",
+  "unit": 6,
+  "unit_pages": [
+   194,
+   243
+  ]
  },
  {
   "id": "C23",
@@ -227,7 +337,12 @@
    244,
    254
   ],
-  "question": "How do I find the length of a vector in the plane?"
+  "question": "How do I find the length of a vector in the plane?",
+  "unit": 7,
+  "unit_pages": [
+   244,
+   253
+  ]
  },
  {
   "id": "C24",
@@ -237,7 +352,12 @@
    255,
    260
   ],
-  "question": "How do I multiply two 2x2 matrices?"
+  "question": "How do I multiply two 2x2 matrices?",
+  "unit": 8,
+  "unit_pages": [
+   254,
+   268
+  ]
  },
  {
   "id": "C25",
@@ -247,7 +367,12 @@
    261,
    269
   ],
-  "question": "How do I find the determinant and the inverse of a 2x2 matrix?"
+  "question": "How do I find the determinant and the inverse of a 2x2 matrix?",
+  "unit": 8,
+  "unit_pages": [
+   254,
+   268
+  ]
  },
  {
   "id": "C26",
@@ -257,7 +382,12 @@
    270,
    272
   ],
-  "question": "How do I calculate the variance of a data set?"
+  "question": "How do I calculate the variance of a data set?",
+  "unit": 9,
+  "unit_pages": [
+   269,
+   282
+  ]
  },
  {
   "id": "C27",
@@ -267,7 +397,12 @@
    273,
    276
   ],
-  "question": "What is standard deviation and how is it related to the variance?"
+  "question": "What is standard deviation and how is it related to the variance?",
+  "unit": 9,
+  "unit_pages": [
+   269,
+   282
+  ]
  },
  {
   "id": "C28",
@@ -277,7 +412,12 @@
    277,
    277
   ],
-  "question": "What is the coefficient of variation used for?"
+  "question": "What is the coefficient of variation used for?",
+  "unit": 9,
+  "unit_pages": [
+   269,
+   282
+  ]
  },
  {
   "id": "C29",
@@ -287,7 +427,12 @@
    284,
    300
   ],
-  "question": "In how many ways can 5 different books be arranged on a shelf?"
+  "question": "In how many ways can 5 different books be arranged on a shelf?",
+  "unit": 10,
+  "unit_pages": [
+   283,
+   335
+  ]
  },
  {
   "id": "C30",
@@ -297,6 +442,11 @@
    310,
    315
   ],
-  "question": "How do I calculate the probability of an event?"
+  "question": "How do I calculate the probability of an event?",
+  "unit": 10,
+  "unit_pages": [
+   283,
+   335
+  ]
  }
 ]
