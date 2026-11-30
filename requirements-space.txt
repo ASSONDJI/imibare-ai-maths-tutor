@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+httpx
+pydantic
+pyjwt
+rank_bm25
+snowballstemmer
+huggingface_hub

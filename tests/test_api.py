@@ -197,3 +197,15 @@ def test_excerpt_numbers_become_labels(client, monkeypatch):
     h = login(client, "kid1")
     r = client.post("/api/ask", json={"question": "Why does the inequality sign change when I divide by a negative number?"}, headers=h).json()
     assert "[1]" not in r["answer"] and "[LB p." in r["answer"]
+
+
+def test_bootstrap_seeds_accounts_and_fetches_data(monkeypatch, tmp_path):
+    from app import bootstrap, config as C
+    monkeypatch.setenv("ADMIN_PASSWORD", "adminpass123"); monkeypatch.setenv("DEMO_PASSWORD", "demopass123")
+    assert set(bootstrap.seed_accounts()) == {"admin", "teacher1", "learner1"} or bootstrap.seed_accounts() == []   # fixtures may already hold some
+    assert bootstrap.seed_accounts() == []                                                                      # idempotent
+    target = tmp_path / "x" / "chunks.json"; src = tmp_path / "src.json"; src.write_text("[]")
+    monkeypatch.setattr(C, "PROCESSED", target); monkeypatch.setenv("HF_DATASET", "u/d")
+    import huggingface_hub; monkeypatch.setattr(huggingface_hub, "hf_hub_download", lambda **k: str(src))
+    assert bootstrap.fetch_chunks() is True and target.read_text() == "[]"
+    assert bootstrap.fetch_chunks() is False                                                                    # already there

@@ -6,9 +6,10 @@ import jwt
 from fastapi import Depends, FastAPI, Header, HTTPException, Request
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
-from . import config as C, db, llm, security as sec, tutor
+from . import bootstrap, config as C, db, llm, security as sec, tutor
 
 WEB = Path(__file__).resolve().parent.parent / "web"
+bootstrap.run()
 app = FastAPI(title="REB Maths AI Tutor (prototype)", docs_url="/api/docs", redoc_url=None, openapi_url="/api/openapi.json")
 
 if os.getenv("CORS_ORIGINS"):  # only if the frontend is hosted on another domain
