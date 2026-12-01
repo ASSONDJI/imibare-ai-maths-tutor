@@ -9,3 +9,4 @@ data/processed/
 data/*.db
 data/.jwt_secret
 eval/rating/key.json
+*.deb
