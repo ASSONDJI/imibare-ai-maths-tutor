@@ -16,3 +16,4 @@ Scale: likelihood and impact are Low / Medium / High. "Status" says what exists 
 | 10 | No always-on free hosting | H | M | Run locally or behind a temporary tunnel for tests; sleeping free hosts need a first wake-up | Open; accounts on free hosts are lost at restart |
 | 11 | Garbled equations from PDFs | M | M | Vision or OCR repair on processed pages | Partial; pages 70-108 and 262-290 not finished |
 | 12 | Results not validated by people | H | M | Blind two-rater sheets, SUS protocol, scripts ready | Not done; no human results are reported |
+| 13 | Over-refusal: harmless requests that contain an attack phrase are refused | M | L | Accepted for now: refusal is the safe failure; seen in red-team R04 and R24 | Observed; not yet reduced |
