@@ -84,8 +84,14 @@ Question pages are the chapter page ranges of the Learner's Book (`data/toc/lear
 Install Ollama, run `ollama pull llama3.2:3b`, then a teacher or admin can choose `"provider": "ollama"` in `/api/ask`.
 
 ## Status
-Done: extraction, retrieval and refusal, tutor prompt, four providers, auth and roles, web app (dashboard, chat, voice, revise, teacher, admin), offline PWA shell, tests.
-Code ready, results pending: evaluation, red-team, cost estimate (scripts above). In progress: full revision pack, deployment.
+Done: extraction, retrieval and refusal, tutor prompt, four providers, auth and roles, web app (dashboard, chat, voice, revise, teacher, admin), offline PWA shell, safety pre-check, tests (44), evaluation runs (30 curriculum + 20 bilingual items, several models), red-team log (25 attacks, before vs after), blind rating sheets, usability and cost scripts.
+Not done (and not reported): rating by two human raters and the 3-person usability test (tools and protocol are ready: `eval/RUBRIC.md`, `eval/USABILITY_PROTOCOL.md`), native Kinyarwanda review, the full revision pack, always-on free hosting.
+More: `docs/WORKPLAN.md` (use-case decision and 12-week plan), `docs/RISK_REGISTER.md`, `docs/DEMO_SCRIPT.md`.
 
 ## Limitations
-Kinyarwanda quality is not yet measured. Equations in some PDF pages are garbled in the text layer (handled by vision/OCR on the pages processed so far). Voice input is not available in every browser. Free-tier model quotas limit how many questions can be answered per day.
+- No human ratings yet: the numbers in this repository are automatic retrieval and refusal metrics and red-team verdicts, not teacher judgements.
+- Kinyarwanda quality is not measured; the Kinyarwanda interface and test items are a draft needing a native review.
+- Equations in some PDF pages are garbled in the text layer (vision/OCR applied to the pages processed so far).
+- Voice input is not available in every browser (for example Firefox has no dictation).
+- Free-tier model quotas limit how many questions can be answered per day, and free hosts sleep or lose accounts at restart.
+- The safety filter is keyword based and has not been reviewed by a counsellor.
